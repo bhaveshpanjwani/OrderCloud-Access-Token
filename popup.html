@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OrderCloud Token</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <h1>OrderCloud Token</h1>
+
+      <section id="session" class="block">
+      <div class="block-head">
+        <h2>Session token</h2>
+        <span class="block-summary"></span>
+        <button class="toggle" type="button" hidden>Show</button>
+      </div>
+      <p id="status" class="status" role="status">Reading session…</p>
+
+      <button id="allowBtn" class="allow" type="button" hidden>
+        Add this website
+      </button>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" type="text" readonly value="" placeholder="—" />
+      </div>
+
+      <div class="field">
+        <label for="token">Token</label>
+        <textarea
+          id="token"
+          readonly
+          rows="6"
+          placeholder="No token"
+          disabled
+        ></textarea>
+      </div>
+
+      <button id="copyBtn" type="button" disabled>Copy token</button>
+      </section>
+
+      <section id="imp" class="imp block" hidden>
+        <div class="block-head">
+          <h2>Impersonated token</h2>
+          <span class="block-summary"></span>
+          <button class="toggle" type="button" hidden>Show</button>
+        </div>
+        <p id="impStatus" class="status" role="status"></p>
+
+        <button id="impAllowBtn" class="allow" type="button" hidden>
+          Allow access to the OrderCloud portal
+        </button>
+
+        <div id="impBody">
+
+        <div class="field">
+          <label for="impUser">User</label>
+          <input id="impUser" type="text" readonly value="" placeholder="—" />
+        </div>
+
+        <div class="field">
+          <label for="impToken">Token</label>
+          <textarea id="impToken" readonly rows="4"></textarea>
+        </div>
+
+        <button id="impCopyBtn" type="button">Copy impersonated token</button>
+        <button id="impClearBtn" class="link" type="button">Clear</button>
+        </div>
+      </section>
+
+      <button id="manageBtn" class="link" type="button">Manage websites</button>
+    </main>
+    <script src="sites.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

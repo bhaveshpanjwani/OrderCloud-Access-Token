@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OrderCloud Token — Websites</title>
+    <link rel="stylesheet" href="popup.css" />
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-head">
+        <img src="icons/icon48.png" alt="" width="32" height="32" />
+        <h1>OrderCloud Token</h1>
+      </header>
+
+      <section class="card">
+        <h2>Add a website</h2>
+        <p class="hint">
+          Which website do you want to get an access token from? Enter its
+          address, e.g. <code>www.example.com</code>. Chrome will ask you to
+          confirm access, and the website is saved for next time.
+        </p>
+
+        <form id="addForm" class="add-form" novalidate>
+          <div class="field">
+            <label for="siteInput">Website address</label>
+            <input
+              id="siteInput"
+              type="text"
+              placeholder="www.example.com"
+              autocomplete="off"
+              spellcheck="false"
+            />
+          </div>
+
+          <label class="check">
+            <input id="subdomains" type="checkbox" checked />
+            Include all subdomains
+          </label>
+
+          <button id="addBtn" type="submit">Add website</button>
+        </form>
+
+        <p id="status" class="status" role="status"></p>
+      </section>
+
+      <section class="card">
+        <h2>Your websites</h2>
+        <p id="empty" class="hint" hidden>
+          No websites yet. Add one above, or open the website, click the
+          extension icon and choose <strong>Add</strong>.
+        </p>
+        <ul id="siteList" class="site-list"></ul>
+      </section>
+    </main>
+    <script src="sites.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>
